@@ -103,7 +103,7 @@ export default function Footer() {
 
         {/* Address */}
         <Typography variant="body2" color="text.secondary" textAlign="center" sx={{ mb: 4 }}>
-          5th Floor, 505 Akruti Complex, Nr. Stadium Cross Road, C.G. Road, Navrangpura <br />
+          4th Floor, 406 Akruti Complex, Nr. Stadium Cross Road, C.G. Road, Navrangpura <br />
           Ahmedabad, Gujarat 380009, India
         </Typography>
 

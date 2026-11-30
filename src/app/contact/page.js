@@ -254,7 +254,7 @@ export default function Contact() {
                                     <Stack direction="row" alignItems="center" spacing={2}>
                                         <LocationOnIcon sx={{ color: "#A93C55" }} />
                                         <Typography>
-                                            5th Floor, 505 Akruti Complex, Nr. Stadium Cross Road, Navrangpura <br />
+                                            4th Floor, 406 Akruti Complex, Nr. Stadium Cross Road, Navrangpura <br />
                                             Ahmedabad, Gujarat 380009, India
                                         </Typography>
                                     </Stack>
