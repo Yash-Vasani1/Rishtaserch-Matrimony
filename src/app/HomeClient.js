@@ -304,12 +304,35 @@ export default function HomeClient() {
                     "&:hover": { transform: "translateY(-5px)", boxShadow: "0 8px 25px rgba(16,24,40,0.06)" },
                   }}
                 >
-                  <Avatar
-                    src={story.img}
-                    alt={story.title}
-                    variant="rounded"
-                    sx={{ width: "100%", height: 280, objectFit: "cover", mb: 2 }}
-                  />
+                  <Box
+                    sx={{
+                      position: "relative",
+                      width: "100%",
+                      height: 300,
+                      mb: 2,
+                      borderRadius: 2,
+                      overflow: "hidden",
+                      background: "#F6EEF0",
+                    }}
+                  >
+                    <Box
+                      aria-hidden="true"
+                      sx={{
+                        position: "absolute",
+                        inset: -20,
+                        backgroundImage: `url("${story.img}")`,
+                        backgroundSize: "cover",
+                        backgroundPosition: "center",
+                        filter: "blur(22px) brightness(0.95)",
+                      }}
+                    />
+                    <Box
+                      component="img"
+                      src={story.img}
+                      alt={story.title}
+                      sx={{ position: "relative", width: "100%", height: "100%", objectFit: "contain", display: "block" }}
+                    />
+                  </Box>
                   <Typography variant="h6" sx={{ fontWeight: 700 }}>
                     {story.title}
                   </Typography>

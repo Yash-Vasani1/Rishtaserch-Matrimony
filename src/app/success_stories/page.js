@@ -107,26 +107,53 @@ export default function SuccessStories() {
                   transition: "0.4s",
                   cursor: "pointer",
                   background: "#FFFFFF",
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
                   "&:hover": {
                     transform: "translateY(-8px)",
                     boxShadow: "0 12px 35px rgba(0,0,0,0.12)",
                   },
                 }}
               >
-                {/* Image */}
+                {/* Image: full photo always visible (no face cropping) on a soft blurred backdrop */}
                 <Box
-                  component="img"
-                  src={story.img}
-                  alt={story.title}
                   sx={{
+                    position: "relative",
                     width: "100%",
-                    height: 240,
-                    objectFit: "cover",
+                    height: { xs: 340, sm: 360, md: 380 },
+                    overflow: "hidden",
+                    background: "#F6EEF0",
                   }}
-                />
+                >
+                  <Box
+                    aria-hidden="true"
+                    sx={{
+                      position: "absolute",
+                      inset: -20,
+                      backgroundImage: `url("${story.img}")`,
+                      backgroundSize: "cover",
+                      backgroundPosition: "center",
+                      filter: "blur(22px) brightness(0.95)",
+                    }}
+                  />
+                  <Box
+                    component="img"
+                    src={story.img}
+                    alt={story.title}
+                    sx={{
+                      position: "relative",
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "contain",
+                      objectPosition: "center",
+                      display: "block",
+                    }}
+                  />
+                </Box>
 
                 {/* Content */}
-                <Box sx={{ p: 3, textAlign: "center" }}>
+                <Box sx={{ p: 3, textAlign: "center", flexGrow: 1 }}>
                   <Typography
                     variant="h5"
                     sx={{

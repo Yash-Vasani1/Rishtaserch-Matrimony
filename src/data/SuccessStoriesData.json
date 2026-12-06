@@ -28,5 +28,35 @@
     "title": "Mihir & Kavya",
     "excerpt": "A beautiful journey from strangers to life partners.",
     "img": "/SuccessStories/SuccessStories4.png"
+  },
+  {
+    "id": 6,
+    "title": "Heli & Vishal",
+    "excerpt": "Two families, one beautiful beginning. Heli and Vishal found in each other a best friend, a confidant and a partner for life — and their wedding was a celebration of everything they share.",
+    "img": "/SuccessStories/Heli%20Patel%20and%20vishal%20shah.jpeg"
+  },
+  {
+    "id": 7,
+    "title": "Poojan & Rutu",
+    "excerpt": "It started with one warm conversation and never stopped. Poojan and Rutu discovered shared values, easy laughter and a love that now makes every day feel like a festival.",
+    "img": "/SuccessStories/Poojan%20Patel%20and%20Rutu%20Shah.jpeg"
+  },
+  {
+    "id": 8,
+    "title": "Romil & Dhara",
+    "excerpt": "Different backgrounds, the same dreams. Romil and Dhara proved that the right match is about heart and harmony — and today they walk through life hand in hand.",
+    "img": "/SuccessStories/Romil%20Patel%20and%20Dhara%20Soni.jpeg"
+  },
+  {
+    "id": 9,
+    "title": "Tirth & Mokshi",
+    "excerpt": "A simple hello turned into a promise forever. Tirth and Mokshi built their bond on trust, respect and a lot of smiles, and their families couldn't be happier.",
+    "img": "/SuccessStories/Tirth%20Desai%20and%20Mokshi%20shah.jpeg"
+  },
+  {
+    "id": 10,
+    "title": "Ujjwal & Khushi",
+    "excerpt": "Ujjwal and Khushi's story is pure joy — a perfect match in values and spirit, now beginning a lifetime of togetherness filled with love and blessings.",
+    "img": "/SuccessStories/Ujjwal%20Patel%20And%20khushi%20shah.jpeg"
   }
 ]
