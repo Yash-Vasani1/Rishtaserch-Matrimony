@@ -111,7 +111,7 @@ export default function Footer() {
         <Stack direction="row" spacing={2} justifyContent="center" sx={{ mb: 6 }}>
           <IconButton
             component="a"
-            href="https://instagram.com"
+            href="https://www.instagram.com/rishta_serch"
             target="_blank"
             sx={{
               color: '#A93C55',
@@ -123,7 +123,7 @@ export default function Footer() {
           </IconButton>
           <IconButton
             component="a"
-            href="https://facebook.com"
+            href="https://www.facebook.com/people/Rishtaserach-Matrimony/pfbid0ZWdiRAmAgjHkWXQxbgnVH5BDooHZpfMtzeiM6VV2q4AfJpWzKM54ydwAaGJkdfKal/"
             target="_blank"
             sx={{
               color: '#73293D',
